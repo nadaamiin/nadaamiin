@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm Nada Amin 👋</h1>
-<h3 align="center">Data Analyst | Backend Developer | CS & AI Student @ Cairo University</h3>
+<h3 align="center">Data Analyst | Backend Developer | IS Student @ Cairo University</h3>
 
 <p align="center">
   <a href="http://www.linkedin.com/in/nadaamiin00" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
